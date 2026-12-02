@@ -5,7 +5,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const TEXT = `Breakfast is just dessert with better PR, and a stack of pancakes is cake that society agreed to forgive before noon.`;
+const TEXT = `Soup is a drink with delusions of dinner.`;
 
 const points = [...TEXT].length;
 if (points < 1 || points > 180) {
